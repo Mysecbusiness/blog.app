@@ -1,0 +1,47 @@
+
+*{
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+margin:0;
+background:#f5f7fb;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#111827;
+color:white;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+}
+
+.card{
+background:white;
+max-width:500px;
+margin:auto;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px #ddd;
+}
+
+input,textarea{
+width:100%;
+margin:10px 0;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
